@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shop — AURA</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="products"><canvas id="fx"></canvas><div class="glow"></div><div id="nav"></div>
+<div class="view on"><div class="wrap pg"><div class="c"><span class="tag">Collection</span><h2>All products</h2><p class="sub">Every piece in the AURA collection. Narrow it down by type, price, size, colour or occasion.</p></div>
+<div class="shop">
+ <aside class="filters" id="filters" aria-label="Product filters"></aside>
+ <section class="shop-main">
+  <div class="tb"><button type="button" class="pill" id="ftog">Filters</button><input id="q" type="search" placeholder="Search products…" aria-label="Search products"><select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A to Z</option></select><span id="count" class="cnt"></span></div>
+  <div class="chips factive" id="active"></div>
+  <div class="row all" id="grid"></div>
+ </section>
+</div></div></div>
+<div id="foot"></div>
+<script src="js/config.js"></script><script src="js/fx.js"></script><script src="js/style.js"></script><script src="js/app.js"></script>
+</body></html>
